@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.ruff_cache/
+runs/
+uart-*.log
+*.tsv
+*.pending
+*.usb.json
+*.bin
+*.img
+*.sha256
