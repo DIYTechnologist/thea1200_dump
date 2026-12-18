@@ -8,8 +8,9 @@ The tool only reads NAND. It uses the tested 8 MiB RAM buffer at `0x4007f800`. I
 
 ## UART system Access
 
-Two users with passwords root & emulator
-emulator password is 'blabla' but the account is disabled for login.
+Two users with passwords `root` & `emulator`
+
+`emulator` password is `blabla` but the account is disabled for login.
 
 ## Access UBoot
 
