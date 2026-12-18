@@ -6,6 +6,11 @@ Use the existing Allwinner U-Boot 2014.07 console to copy logical NAND to a sacr
 
 The tool only reads NAND. It uses the tested 8 MiB RAM buffer at `0x4007f800`. It does not change the boot environment, reset the board, or capture physical bootloader blocks, spare/OOB data or UDISK.
 
+## UART system Access
+
+Two users with passwords root & emulator
+emulator password is 'blabla' but the account is disabled for login.
+
 ## Access UBoot
 
 Open Terminal and connect with:
