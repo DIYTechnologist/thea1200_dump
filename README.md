@@ -6,6 +6,23 @@ Use the existing Allwinner U-Boot 2014.07 console to copy logical NAND to a sacr
 
 The tool only reads NAND. It uses the tested 8 MiB RAM buffer at `0x4007f800`. It does not change the boot environment, reset the board, or capture physical bootloader blocks, spare/OOB data or UDISK.
 
+## Access UBoot
+
+Open Terminal and connect with:
+
+```
+sudo picocom \                                                                      
+  --baud 115200 \
+  --databits 8 \
+  --parity n \
+  --stopbits 1 \
+  --flow n \
+  --logfile thea1200-boot.log \
+  /dev/ttyUSB0
+```
+
+hold 's' in terminal and press power on thea1200. You will end up in Uboot. 
+
 ## 1. Prepare Fedora
 
 Run these commands from the directory containing this Makefile. Use Python 3.11 or later. Allow at least 1 GiB of free space for each extraction and temporary space for the offline tests.
