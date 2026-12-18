@@ -1,0 +1,223 @@
+[359]HELLO! BOOT0 is starting!
+[363]boot0 commit : 661185b17e906e5a6492dbf8deec120021180062
+ 
+[382]PL0 cfg: 0x77777771
+[385]PL0 data: 0x00000000
+[388]set pll start
+[391]set pll end
+[392]rtc[0] value = 0x00000000
+[395]rtc[1] value = 0x00000000
+[398]rtc[2] value = 0xf4f4000f
+[402]rtc[3] value = 0x0000b005
+[405]rtc[4] value = 0x00000000
+[408]rtc[5] value = 0x00000000
+[411]DRAM VERSION IS V2_76
+[413]DRAM CLK =924 MHZ
+[416]DRAM Type =3 (3:DDR3,4:DDR4,6:LPDDR2,7:LPDDR3)
+[421]DRAM zq value: 003b3bfb
+[725]IPRD=00590059--PGCR0=00000f7d--PLL=b0004c00
+[729]Actual DRAM SIZE =512 M
+[732]DRAM SIZE =512 M,para1 = 000030ea,para2 = 02000000
+[744]DRAM simple test OK.
+[747]dram size =512
+[750]boot0 Nand0 clk: 10MHz,PERI=1200,N=8,M=15,T=10
+[755]boot0 Nand Ecc clk: 20MHz,PERI=1200,N=4,M=15,T=20
+[760]NB0 : nand phy init ok
+[763]block from 4 to 57
+[766]nand block 4 is bad
+[769]nand block 5 is bad
+[772]nand block 6 is bad
+[775]nand block 7 is bad
+[779]current block is 8 and last block is 57.
+[824]current block is 9 and last block is 57.
+[870]current block is 10 and last block is 57.
+[916]current block is 11 and last block is 57.
+[961]current block is 12 and last block is 57.
+[1007]current block is 13 and last block is 57.
+[1053]current block is 14 and last block is 57.
+[1098]current block is 15 and last block is 57.
+[1144]current block is 16 and last block is 57.
+[1190]current block is 17 and last block is 57.
+[1263]The file stored in start block %u is perfect.
+[1268]Entry_name        = u-boot
+[1279]Entry_name        = parameter
+[1282]Entry_name        = monitor
+[1286]Entry_name        = scp
+[1295]set arisc reset to de-assert state
+[1299]Entry_name        = soc-cfg
+[1303]Entry_name        = dtb
+[1307]Entry_name        = board-cfg
+[1310]Entry_name        = board-fex
+[1314]Entry_name        = esm-img
+[1318]Ready to disable icache.
+[1321]Jump to secend Boot.INFO:    Configuring SPC Controller
+NOTICE:  BL3-1: v1.0(debug):44419c5
+NOTICE:  BL3-1: Built : 14:40:23, Sep 27 2018
+NOTICE:  BL3-1 commit: 44419c5ca2c8946bc597bbd0ae5ce3e5a68529c2
+
+INFO:    BL3-1: Initializing runtime services
+ERROR:   Error initializing runtime service tspd_fast
+INFO:    BL3-1: Preparing for EL3 exit to normal world
+INFO:    BL3-1: Next image address = 0x4a000000
+INFO:    BL3-1: Next image spsr = 0x1d3
+
+
+U-Boot 2014.07 (Aug 20 2026 - 15:17:39) Allwinner Tech 
+
+uboot commit : 3fb0987adc0e4738bebc88dc4111ae50359cf7ca
+ 
+secure enable bit: 0
+normal mode: with secure monitor
+I2C:   ready
+[1.368]pmbus:   ready
+u0:3efefb8a
+[1.368][ARISC] :arisc initialize
+[1.393][ARISC] :arisc para ok
+[SCP] :sunxi-arisc driver begin startup 2
+[SCP] :arisc version: [0.4.19]
+[SCP] :sunxi-arisc driver v1.10 is starting
+[1.407][ARISC] :sunxi-arisc driver startup succeeded
+set pc_bias(1) bias:1800
+set pg_bias(5) bias:1800
+probe axp is dummy
+[1.407]PMU: cpux 1320 Mhz,AXI=440 Mhz
+PLL6=600 Mhz,AHB1=200 Mhz, APB1=100Mhz MBus=400Mhz
+DRAM:  512 MiB
+[1.409]fdt addr: 0x5e6cd960
+[1.409]gd->fdt_size: 0x19280
+Relocation Offset is: 15def000
+gic: sec monitor mode
+[box standby] read rtc = 0xf4f4000f
+[box standby] start_type = 0x0
+[box standby] to kernel
+ir boot recovery not used
+[1.458][key recovery] no key press.
+[1.458]power on cpu1
+[1.459][cpu1]task entry
+[cpu1]no pmu exist
+[1.459][cpu1]PowerBus = 0( 2:vBus 3:acBus other: not exist)
+[1.459][cpu1]no battery exist
+[cpu1]advert_enable not set ret(0) advert_enable(0)
+[1.468]power on cpu2
+workmode = 0,storage type = 0
+[1.468]NAND: NAND_UbootInit
+[1.468]NAND_UbootInit start
+[1.468]NB1: enter NAND_LogicInit
+[1.469][cpu2]task entry
+[1.472][cpu2]ready to work
+[cpu2]bmp lzma decode err
+[1.477][cpu2]cpu 2 enter wfi mode
+[1.480]uboot: nand version: 3 6015 20260616 15270101 
+[1.485]not burn nand partition table!
+[1.488]NB1: nftl num: 1 
+[1.491]init nftl: 0
+[1.527][cpu1]cpu 1 enter wfi mode
+[2.665][NE]not power on gc 344!
+[2.665]NB1: NAND_LogicInit ok, result = 0x0
+[2.665]NAND_UbootInit end: 0x0
+[2.665]sunxi flash init ok
+used mbr [0], count = 3
+[2.667]try to burn key
+fail to find part named env
+Using default environment
+
+--------fastboot partitions--------
+-total partitions:3-
+-name-        -start-       -size-      
+boot        : 1000000       1000000     
+rootfs      : 2000000       1ae00000    
+UDISK       : 1ce00000      0           
+-----------------------------------
+[2.687][mmc]: MMC Device 2 not found
+[2.691]base bootcmd=run setargs_nand boot_normal
+[2.695]bootcmd set setargs_nand
+no misc partition is found
+[2.700]to be run cmd=run setargs_nand boot_normal
+have not burned wifi_mac in efuse
+have not burned mac in efuse
+get secure storage map err
+check user data form private
+the private part isn't exist
+[2.719](sunxi):update dtb dram start
+[2.723]update dtb dram  end
+serial is: dc0001045709408c2413
+[2.726]inter uboot shell
+Hit any key to stop autoboot:  0 
+[2.732]read partition: boot or recovery
+[3.588]sunxi flash read :offset 1000000, 13351064 bytes OK
+Android's image name: sun50i_arm64
+Kernel load addr 0x40080000 size 9311 KiB
+RAM disk load addr 0x41000000 size 2704 KiB
+[3.591]ready to boot
+[3.592]check cpu power status
+[3.592]cpu2 has poweroff
+[3.592]cpu1 has poweroff
+[3.592]prepare for kernel
+[3.593]check cpu power status
+[3.596]cpu2 has poweroff
+[3.598]cpu1 has poweroff
+NAND_UbootExit
+[3.602]NB1: NAND_LogicExit
+[3.604]
+Starting kernel ...
+
+INFO:    BL3-1: Next image address = 0x40080000
+INFO:    BL3-1: Next image spsr = 0x3c5
+[    0.070593] acx00_i2c_probe,l:264
+[    0.070593] acx00_init_work,l:127
+[    0.086701] devfreq dramfreq: Couldn't update frequency transition information.
+[    0.086725] sunxi_dramfreq_irq_mask_control: the key master doesn't exit
+[    0.200723] acx00_init_work,l:134
+[    0.210501] Warning: can not find np for pmic0. 
+[    0.210526] Warning: can not find np for pmic1. 
+[    0.210604] add_sys_pwr_dm: get ldo name  for id: vdd-cpus failed
+[    0.210611] add_sys_pwr_dm: get ldo name  for id: vcc-lpddr failed
+[    0.210635] add_sys_pwr_dm: axpdummy_ldo4 ldo already alwayson.
+[    0.210642] add_sys_pwr_dm: get ldo name  for id: vcc-ldoin failed
+[    0.210663] add_sys_pwr_dm: axpdummy_ldo7 ldo already alwayson.
+[    0.210689] Warning: can not find np for dynamic_standby_para. 
+[    0.211128] sunxi_bootup_extend_probe: bootup extend state 1
+[    0.211133] bootup extend probe ok
+[    0.211403] failed to get easy_light_used assign
+[    0.211408] failed to get normal led pin assign
+[    0.211412] failed to get standby led pin assign
+[    0.211415] failed to get standby led pin assign
+[    0.420703] hci: request ohci0-controller gpio:357
+[    0.694704] failed to get gpio-spdif gpio from dts,spdif_gpio:-2
+[    0.704928] Error: get hdmi power node failed
+[    0.713619] acx00-codec acx00-codec: failed request gpio-spk
+[    0.735145] [NAND]nand comperaliti: allwinner,sun50iw6-nand
+[    0.746603] [NAND]nand init start
+[    0.756382] kernel: nand version: 3 6015 20260616 15270101
+[    2.472911] [NE]not power on gc 343!
+[    2.479692] [NAND]nand init end
+init started: BusyBox v1.37.0 (2026-06-19 13:03:20 UTC)
+starting pid 979, tty '': '/bin/mount -t proc proc /proc'
+starting pid 980, tty '': '/bin/mkdir -p /dev/pts /dev/shm'
+starting pid 981, tty '': '/bin/mount -a'
+starting pid 982, tty '': '/bin/mkdir -p /run/lock/subsys'
+can't open /dev/null: No such file or directory
+can't open /dev/null: No such file or directory
+can't open /dev/null: No such file or directory
+can't open /dev/null: No such file or directory
+starting pid 987, tty '': '/bin/hostname -F /etc/hostname'
+starting pid 988, tty '': '/etc/init.d/rcS'
+seedrng: can't create directory '/var/lib/seedrng': Read-only file system
+Populating /dev using udev: done
+Starting Skyline...
+starting pid 1042, tty '/dev/ttyS0': '/sbin/getty -L  ttyS0 0 vt100 '
+
+[01;32m ___     _              ___                     _   _      _
+| _ \___| |_ _ _ ___   / __|__ _ _ __  ___ ___ | | | |_ __| |
+|   / -_)  _| '_/ _ \ | (_ / _` | '  \/ -_|_-< | |_|  _/ _` |
+|_|_\___|\__|_| \___/  \___\__,_|_|_|_\___/__/ |____\__\__,_|
+
+[01;33mTHEA1200 [00;36m(C) 2026 RGL[00;37m
+
+redquarksix login: emulator
+Password: 
+Login incorrect
+login[1042]: invalid password for 'emulator' on 'ttyS0'
+redquarksix login: 
+process '/sbin/getty -L  ttyS0 0 vt100 ' (pid 1042) exited. Scheduling for restart.
+starting pid 1057, tty '/dev/ttyS0': '/sbin/getty -L  ttyS0 0 vt100 '

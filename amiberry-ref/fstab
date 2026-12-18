@@ -1,0 +1,18 @@
+# <file system> <mount pt>      <type>  <options>       <dump>  <pass>
+/dev/root       /               ext2    rw,noauto       0       1
+proc            /proc           proc    defaults        0       0
+devpts          /dev/pts        devpts  defaults,gid=5,mode=620,ptmxmode=0666   0       0
+tmpfs           /dev/shm        tmpfs   mode=1777       0       0
+tmpfs           /tmp            tmpfs   mode=1777       0       0
+tmpfs           /run            tmpfs   mode=0755,nosuid,nodev  0       0
+sysfs           /sys            sysfs   defaults        0       0
+# for the chroot
+sysfs           /emulator/sys             sysfs   defaults        0       0
+dev             /emulator/dev             devtmpfs defaults       0       0
+/tmp            /emulator/tmp             none    bind  0       0
+/lib            /emulator/lib             none    bind  0       0
+/etc            /emulator/etc             none    bind  0       0
+/run            /emulator/run             none    bind  0       0
+/usr/lib        /emulator/usr/lib         none    bind  0       0
+/usr/share      /emulator/usr/share       none    bind  0       0
+
